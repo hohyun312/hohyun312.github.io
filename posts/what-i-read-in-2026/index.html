@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en" dir="auto" data-theme="auto">
+
+<head><meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta name="robots" content="index, follow">
+<title>What I Read in 2026 | Hohyun Kim</title>
+<meta name="keywords" content="reading, machine learning">
+<meta name="description" content="Twelve months of papers, and the themes they trace.">
+<meta name="author" content="Hohyun Kim">
+<link rel="canonical" href="https://hohyun312.github.io/posts/what-i-read-in-2026/">
+<link crossorigin="anonymous" href="/assets/css/stylesheet.6ff46447b1fa3f8a5cc0bcae48088decc3ae37f5fbc99406a3aefc3bf0e6044a.css" integrity="sha256-b/RkR7H6P4pcwLyuSAiN7MOuN/X7yZQGo678O/DmBEo=" rel="preload stylesheet" as="style">
+<link rel="icon" href="https://hohyun312.github.io/images/favicon.ico">
+<link rel="icon" type="image/png" sizes="16x16" href="https://hohyun312.github.io/images/favicon-16x16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://hohyun312.github.io/images/favicon-32x32.png">
+<link rel="apple-touch-icon" href="https://hohyun312.github.io/images/apple-touch-icon.png">
+<link rel="mask-icon" href="https://hohyun312.github.io/safari-pinned-tab.svg">
+<meta name="theme-color" content="#2e2e33">
+<meta name="msapplication-TileColor" content="#2e2e33">
+<link rel="alternate" hreflang="en" href="https://hohyun312.github.io/posts/what-i-read-in-2026/">
+<noscript>
+    <style>
+        #theme-toggle,
+        .top-link {
+            display: none;
+        }
+
+    </style>
+    <style>
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --theme: rgb(29, 30, 32);
+                --entry: rgb(46, 46, 51);
+                --primary: rgb(218, 218, 219);
+                --secondary: rgb(155, 156, 157);
+                --tertiary: rgb(65, 66, 68);
+                --content: rgb(196, 196, 197);
+                --code-block-bg: rgb(46, 46, 51);
+                --code-bg: rgb(55, 56, 62);
+                --border: rgb(51, 51, 51);
+                color-scheme: dark;
+            }
+
+            .list {
+                background: var(--theme);
+            }
+
+            .toc {
+                background: var(--entry);
+            }
+        }
+
+    </style>
+</noscript>
+<script>
+    if (localStorage.getItem("pref-theme") === "dark") {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else if (localStorage.getItem("pref-theme") === "light") {
+       document.querySelector("html").dataset.theme = 'light';
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+        document.querySelector("html").dataset.theme = 'dark';
+    } else {
+        document.querySelector("html").dataset.theme = 'light';
+    }
+
+</script><meta property="og:url" content="https://hohyun312.github.io/posts/what-i-read-in-2026/">
+  <meta property="og:site_name" content="Hohyun Kim">
+  <meta property="og:title" content="What I Read in 2026">
+  <meta property="og:description" content="Twelve months of papers, and the themes they trace.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:type" content="article">
+    <meta property="article:section" content="posts">
+    <meta property="article:published_time" content="2026-12-31T00:00:00+00:00">
+    <meta property="article:modified_time" content="2026-12-31T00:00:00+00:00">
+    <meta property="article:tag" content="Reading">
+    <meta property="article:tag" content="Machine Learning">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="What I Read in 2026">
+  <meta name="twitter:description" content="Twelve months of papers, and the themes they trace.">
+
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position":  1 ,
+      "name": "Posts",
+      "item": "https://hohyun312.github.io/posts/"
+    }, 
+    {
+      "@type": "ListItem",
+      "position":  2 ,
+      "name": "What I Read in 2026",
+      "item": "https://hohyun312.github.io/posts/what-i-read-in-2026/"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "What I Read in 2026",
+  "name": "What I Read in 2026",
+  "description": "Twelve months of papers, and the themes they trace.",
+  "keywords": [
+    "reading", "machine learning"
+  ],
+  "articleBody": "I kept a running list of every paper and article I read this year. Here is the shape of it — what pulled my attention, and when.\nWhat I was interested in, month by month\nDarker means more of that month's reading went to the theme. A paper can carry more than one theme.\nJanFebMarAprMayJunJulAugSepOctNovDec Language models \u0026 text gen Diffusion \u0026 flow matching Optimization \u0026 training dynamics RL, imitation \u0026 control Variational \u0026 latent-variable Molecular \u0026 single-cell GFlowNets Energy-based models Alignment \u0026 AI safety Adversarial \u0026 divergence objectives Interpretability \u0026 probing Graphs \u0026 structure lessmore The words that defined each month\nLeft to right is January to December. A term sits over the month it belonged to, but words spill into their neighbours — interests rarely stop at a month boundary. Bigger means more distinctive to that month; each month's leading term is picked out in colour.\nJanFebMarAprMayJunJulAugSepOctNovDec2026beam searchJanuarycausal mediationFebruarytokenizerMarchoverparameterizationAprilprobesMayGAILJunered-teamingJulylatent EBMAugustSEGOSeptemberThompsonOctoberdiffusion languageNovemberscVIDecemberimage generationJanuaryBERT NLP pipelineFebruarySmolLM2Marchneural networksAprilimage classificationMayhigh-reward statesJunesequential Monte CarloJulyexploration marginal matchingAugustmolecular optimizationSeptemberimage inpainting colorizationOctoberdiscrete diffusionNovemberSPINDecemberunlikelihoodJanuarybiological sequence designFebruarygradient estimatorMarchenergy transformerAprilinstabilitiesMayhigh-probability regionsJunegenerative flow networksJulySMMAugustGraphOptSeptemberscore-based generativeOctobertext generationNovemberdemonstrationDecemberVARJanuarypolysemanticityFebruarygraph diffusionMarchsubliminalAprilregularizationMayACEJunesynthesizableJulyhigh-entropy tokensAugustDxMISeptemberSDEOctoberflow matchingNovemberself-playDecembervisual autoregressiveJanuarygender biasFebruarygraph DiTMarchEBTsAprilSGDMaybalance GFlowNetsJuneboosted GFlowNetsJulyadversarialAugustadversarial EBMsSeptemberflow matchingOctobersingle-cellNovembersuperintelligenceDecembernext-scale predictionJanuarymechanistic interpretabilityFebruarynon-canonical tokenizationsMarchassociative memoryAprilweight decayMayf-divergenceJuneexposure biasJulydivergence triangleAugustmaximum entropy inverseSeptemberone-stepOctoberlatent diffusionNovemberSFTDecember Built from my reading list for the year. Titles and abstracts were fetched from arXiv, Nature and the original sites; themes are assigned by keyword rules over title + abstract, so a paper can appear in several rows. Rows are ordered by how much of the year they took up.\n",
+  "wordCount" : "246",
+  "inLanguage": "en",
+  "datePublished": "2026-12-31T00:00:00Z",
+  "dateModified": "2026-12-31T00:00:00Z",
+  "author":{
+    "@type": "Person",
+    "name": "Hohyun Kim"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://hohyun312.github.io/posts/what-i-read-in-2026/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Hohyun Kim",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://hohyun312.github.io/images/favicon.ico"
+    }
+  }
+}
+</script>
+</head>
+<body id="top">
+    <header class="header">
+    <nav class="header-nav">
+        <div class="logo">
+            <a href="https://hohyun312.github.io/" accesskey="h" title="Hohyun Kim (Alt + H)">Hohyun Kim</a>
+            <div class="logo-switches">
+                <button id="theme-toggle" class="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+        <ul id="menu" class="menu">
+            <li>
+                <a href="https://hohyun312.github.io/" title="Home">
+                    <span>Home</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://hohyun312.github.io/posts/" title="Posts">
+                    <span>Posts</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+</header>
+<main class="main">
+
+<article class="post-single">
+  <header class="post-header">
+    
+    <h1 class="post-title entry-hint-parent">
+      What I Read in 2026
+    </h1>
+    <div class="post-meta">
+
+<span title='2026-12-31 00:00:00 +0000 UTC'>December 31, 2026</span>&nbsp;·&nbsp;<span>2 min</span>&nbsp;·&nbsp;<span>Hohyun Kim</span>
+
+</div>
+  </header> 
+  <div class="post-content md-content"><p>I kept a running list of every paper and article I read this year. Here is the
+shape of it — what pulled my attention, and when.</p>
+<div class="rv-root">
+<style>
+.rv-root{
+  --surface-1:#fcfcfb; --surface-2:#f0efec; --rule:#e3e2de;
+  --text-primary:#0b0b0b; --text-secondary:#52514e; --text-muted:#78766f;
+  --accent:#2a78d6; --cloud-bg:#f1efe9;
+  --b0:#86b6ef; --b0ink:#0b0b0b;
+  --b1:#5598e7; --b1ink:#0b0b0b;
+  --b2:#2a78d6; --b2ink:#0b0b0b;
+  --b3:#1c5cab; --b3ink:#ffffff;
+  --b4:#104281; --b4ink:#ffffff;
+  color-scheme:light; margin:1.5rem 0; color:var(--text-primary);
+}
+@media (prefers-color-scheme:dark){ :root:where(:not([data-theme="light"])) .rv-root{
+  --surface-1:#1a1a19; --surface-2:#242423; --rule:#3a3a37;
+  --text-primary:#ffffff; --text-secondary:#c3c2b7; --text-muted:#97958c;
+  --accent:#3987e5; --cloud-bg:#2a2926;
+  --b0:#184f95; --b0ink:#ffffff;
+  --b1:#256abf; --b1ink:#ffffff;
+  --b2:#3987e5; --b2ink:#0b0b0b;
+  --b3:#6da7ec; --b3ink:#0b0b0b;
+  --b4:#9ec5f4; --b4ink:#0b0b0b;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"] .rv-root{
+  --surface-1:#1a1a19; --surface-2:#242423; --rule:#3a3a37;
+  --text-primary:#ffffff; --text-secondary:#c3c2b7; --text-muted:#97958c;
+  --accent:#3987e5; --cloud-bg:#2a2926;
+  --b0:#184f95; --b0ink:#ffffff;
+  --b1:#256abf; --b1ink:#ffffff;
+  --b2:#3987e5; --b2ink:#0b0b0b;
+  --b3:#6da7ec; --b3ink:#0b0b0b;
+  --b4:#9ec5f4; --b4ink:#0b0b0b;
+  color-scheme:dark;
+}
+.rv-root *{box-sizing:border-box}
+.rv-h{font-size:.95rem;font-weight:650;margin:0 0 .15rem}
+.rv-sub{font-size:.8rem;color:var(--text-secondary);margin:0 0 .9rem}
+.rv-scroll{overflow-x:auto;padding-bottom:.4rem}
+.rv-grid{display:grid;
+  grid-template-columns:minmax(170px,1.4fr) repeat(12,minmax(34px,1fr));
+  gap:2px;min-width:600px}
+.rv-colhead,.rv-rowlabel{font-size:.72rem;color:var(--text-secondary);display:flex;align-items:center}
+.rv-colhead{justify-content:center;padding-bottom:.25rem}
+.rv-rowlabel{padding-right:.6rem;justify-content:flex-end;text-align:right;line-height:1.2}
+.rv-cell{height:30px;border-radius:4px;cursor:default;transition:transform .08s}
+.rv-cell:hover,.rv-cell:focus-visible{transform:scale(1.12);outline:none;position:relative;z-index:2}
+.rv-zero{background:var(--surface-2)}
+.rv-b0{background:var(--b0)} .rv-b1{background:var(--b1)} .rv-b2{background:var(--b2)}
+.rv-b3{background:var(--b3)} .rv-b4{background:var(--b4)}
+.rv-legend{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin-top:.8rem;
+  font-size:.72rem;color:var(--text-muted)}
+.rv-sw{width:14px;height:14px;border-radius:3px;display:inline-block}
+.rv-tip{position:fixed;pointer-events:none;opacity:0;transition:opacity .1s;z-index:60;
+  background:var(--text-primary);color:var(--surface-1);padding:.35rem .55rem;border-radius:5px;
+  font-size:.72rem;white-space:nowrap;box-shadow:0 2px 10px rgba(0,0,0,.22)}
+.rv-note{font-size:.72rem;color:var(--text-muted);margin-top:1rem;line-height:1.55}
+.rv-wide{background:var(--cloud-bg);border-radius:10px;
+  padding:.7rem .5rem .1rem;width:min(1180px,94vw);margin-left:calc(50% - min(590px,47vw));
+  margin-right:calc(50% - min(590px,47vw));overflow-x:auto}
+.rv-cloud{width:100%;height:auto;display:block;margin:.6rem 0 .2rem;min-width:720px}
+.rv-rule{stroke:var(--rule);stroke-width:1}
+.rv-ax{fill:var(--text-muted);font-size:11px;text-anchor:middle;font-family:inherit}
+.rv-year{fill:var(--text-secondary);font-size:13px;text-anchor:start;font-weight:700;
+  letter-spacing:.04em;font-family:inherit}
+.rv-w{fill:var(--text-secondary);text-anchor:middle;font-weight:600;
+  font-family:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,"Times New Roman",serif;paint-order:stroke}
+.rv-wE{fill:var(--accent);font-weight:700}
+</style>
+
+<p class="rv-h">What I was interested in, month by month</p>
+<p class="rv-sub">Darker means more of that month's reading went to the theme. A paper can carry more than one theme.</p>
+<div class="rv-scroll">
+  <div class="rv-grid" role="grid" aria-label="Reading intensity per theme per month">
+    <div></div><div class="rv-colhead">Jan</div><div class="rv-colhead">Feb</div><div class="rv-colhead">Mar</div><div class="rv-colhead">Apr</div><div class="rv-colhead">May</div><div class="rv-colhead">Jun</div><div class="rv-colhead">Jul</div><div class="rv-colhead">Aug</div><div class="rv-colhead">Sep</div><div class="rv-colhead">Oct</div><div class="rv-colhead">Nov</div><div class="rv-colhead">Dec</div>
+    <div class="rv-rowlabel" title="Language models &amp; text gen">Language models &amp; text gen</div><div class="rv-cell rv-b2" role="gridcell" data-t="Language models &amp; text gen" data-m="Jan" data-lv="steady" tabindex="0" aria-label="Language models &amp; text gen, Jan: steady"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Language models &amp; text gen" data-m="Feb" data-lv="steady" tabindex="0" aria-label="Language models &amp; text gen, Feb: steady"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Language models &amp; text gen" data-m="Mar" data-lv="steady" tabindex="0" aria-label="Language models &amp; text gen, Mar: steady"></div><div class="rv-cell rv-b1" role="gridcell" data-t="Language models &amp; text gen" data-m="Apr" data-lv="light" tabindex="0" aria-label="Language models &amp; text gen, Apr: light"></div><div class="rv-cell rv-b1" role="gridcell" data-t="Language models &amp; text gen" data-m="May" data-lv="light" tabindex="0" aria-label="Language models &amp; text gen, May: light"></div><div class="rv-cell rv-b1" role="gridcell" data-t="Language models &amp; text gen" data-m="Jun" data-lv="light" tabindex="0" aria-label="Language models &amp; text gen, Jun: light"></div><div class="rv-cell rv-b1" role="gridcell" data-t="Language models &amp; text gen" data-m="Jul" data-lv="light" tabindex="0" aria-label="Language models &amp; text gen, Jul: light"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Language models &amp; text gen" data-m="Aug" data-lv="occasional" tabindex="0" aria-label="Language models &amp; text gen, Aug: occasional"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Language models &amp; text gen" data-m="Sep" data-lv="occasional" tabindex="0" aria-label="Language models &amp; text gen, Sep: occasional"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Language models &amp; text gen" data-m="Oct" data-lv="occasional" tabindex="0" aria-label="Language models &amp; text gen, Oct: occasional"></div><div class="rv-cell rv-b4" role="gridcell" data-t="Language models &amp; text gen" data-m="Nov" data-lv="dominant" tabindex="0" aria-label="Language models &amp; text gen, Nov: dominant"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Language models &amp; text gen" data-m="Dec" data-lv="steady" tabindex="0" aria-label="Language models &amp; text gen, Dec: steady"></div>
+    <div class="rv-rowlabel" title="Diffusion &amp; flow matching">Diffusion &amp; flow matching</div><div class="rv-cell rv-b1" role="gridcell" data-t="Diffusion &amp; flow matching" data-m="Jan" data-lv="light" tabindex="0" aria-label="Diffusion &amp; flow matching, Jan: light"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Diffusion &amp; flow matching" data-m="Feb" data-lv="nothing" tabindex="0" aria-label="Diffusion &amp; flow matching, Feb: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Diffusion &amp; flow matching" data-m="Mar" data-lv="occasional" tabindex="0" aria-label="Diffusion &amp; flow matching, Mar: occasional"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Diffusion &amp; flow matching" data-m="Apr" data-lv="occasional" tabindex="0" aria-label="Diffusion &amp; flow matching, Apr: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Diffusion &amp; flow matching" data-m="May" data-lv="nothing" tabindex="0" aria-label="Diffusion &amp; flow matching, May: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Diffusion &amp; flow matching" data-m="Jun" data-lv="nothing" tabindex="0" aria-label="Diffusion &amp; flow matching, Jun: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Diffusion &amp; flow matching" data-m="Jul" data-lv="occasional" tabindex="0" aria-label="Diffusion &amp; flow matching, Jul: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Diffusion &amp; flow matching" data-m="Aug" data-lv="nothing" tabindex="0" aria-label="Diffusion &amp; flow matching, Aug: nothing"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Diffusion &amp; flow matching" data-m="Sep" data-lv="steady" tabindex="0" aria-label="Diffusion &amp; flow matching, Sep: steady"></div><div class="rv-cell rv-b3" role="gridcell" data-t="Diffusion &amp; flow matching" data-m="Oct" data-lv="heavy" tabindex="0" aria-label="Diffusion &amp; flow matching, Oct: heavy"></div><div class="rv-cell rv-b4" role="gridcell" data-t="Diffusion &amp; flow matching" data-m="Nov" data-lv="dominant" tabindex="0" aria-label="Diffusion &amp; flow matching, Nov: dominant"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Diffusion &amp; flow matching" data-m="Dec" data-lv="steady" tabindex="0" aria-label="Diffusion &amp; flow matching, Dec: steady"></div>
+    <div class="rv-rowlabel" title="Optimization &amp; training dynamics">Optimization &amp; training dynamics</div><div class="rv-cell rv-zero" role="gridcell" data-t="Optimization &amp; training dynamics" data-m="Jan" data-lv="nothing" tabindex="0" aria-label="Optimization &amp; training dynamics, Jan: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Optimization &amp; training dynamics" data-m="Feb" data-lv="nothing" tabindex="0" aria-label="Optimization &amp; training dynamics, Feb: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Optimization &amp; training dynamics" data-m="Mar" data-lv="occasional" tabindex="0" aria-label="Optimization &amp; training dynamics, Mar: occasional"></div><div class="rv-cell rv-b1" role="gridcell" data-t="Optimization &amp; training dynamics" data-m="Apr" data-lv="light" tabindex="0" aria-label="Optimization &amp; training dynamics, Apr: light"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Optimization &amp; training dynamics" data-m="May" data-lv="steady" tabindex="0" aria-label="Optimization &amp; training dynamics, May: steady"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Optimization &amp; training dynamics" data-m="Jun" data-lv="occasional" tabindex="0" aria-label="Optimization &amp; training dynamics, Jun: occasional"></div><div class="rv-cell rv-b3" role="gridcell" data-t="Optimization &amp; training dynamics" data-m="Jul" data-lv="heavy" tabindex="0" aria-label="Optimization &amp; training dynamics, Jul: heavy"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Optimization &amp; training dynamics" data-m="Aug" data-lv="steady" tabindex="0" aria-label="Optimization &amp; training dynamics, Aug: steady"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Optimization &amp; training dynamics" data-m="Sep" data-lv="steady" tabindex="0" aria-label="Optimization &amp; training dynamics, Sep: steady"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Optimization &amp; training dynamics" data-m="Oct" data-lv="nothing" tabindex="0" aria-label="Optimization &amp; training dynamics, Oct: nothing"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Optimization &amp; training dynamics" data-m="Nov" data-lv="steady" tabindex="0" aria-label="Optimization &amp; training dynamics, Nov: steady"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Optimization &amp; training dynamics" data-m="Dec" data-lv="steady" tabindex="0" aria-label="Optimization &amp; training dynamics, Dec: steady"></div>
+    <div class="rv-rowlabel" title="RL, imitation &amp; control">RL, imitation &amp; control</div><div class="rv-cell rv-b1" role="gridcell" data-t="RL, imitation &amp; control" data-m="Jan" data-lv="light" tabindex="0" aria-label="RL, imitation &amp; control, Jan: light"></div><div class="rv-cell rv-b0" role="gridcell" data-t="RL, imitation &amp; control" data-m="Feb" data-lv="occasional" tabindex="0" aria-label="RL, imitation &amp; control, Feb: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="RL, imitation &amp; control" data-m="Mar" data-lv="nothing" tabindex="0" aria-label="RL, imitation &amp; control, Mar: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="RL, imitation &amp; control" data-m="Apr" data-lv="nothing" tabindex="0" aria-label="RL, imitation &amp; control, Apr: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="RL, imitation &amp; control" data-m="May" data-lv="occasional" tabindex="0" aria-label="RL, imitation &amp; control, May: occasional"></div><div class="rv-cell rv-b3" role="gridcell" data-t="RL, imitation &amp; control" data-m="Jun" data-lv="heavy" tabindex="0" aria-label="RL, imitation &amp; control, Jun: heavy"></div><div class="rv-cell rv-b3" role="gridcell" data-t="RL, imitation &amp; control" data-m="Jul" data-lv="heavy" tabindex="0" aria-label="RL, imitation &amp; control, Jul: heavy"></div><div class="rv-cell rv-b2" role="gridcell" data-t="RL, imitation &amp; control" data-m="Aug" data-lv="steady" tabindex="0" aria-label="RL, imitation &amp; control, Aug: steady"></div><div class="rv-cell rv-b1" role="gridcell" data-t="RL, imitation &amp; control" data-m="Sep" data-lv="light" tabindex="0" aria-label="RL, imitation &amp; control, Sep: light"></div><div class="rv-cell rv-b1" role="gridcell" data-t="RL, imitation &amp; control" data-m="Oct" data-lv="light" tabindex="0" aria-label="RL, imitation &amp; control, Oct: light"></div><div class="rv-cell rv-b0" role="gridcell" data-t="RL, imitation &amp; control" data-m="Nov" data-lv="occasional" tabindex="0" aria-label="RL, imitation &amp; control, Nov: occasional"></div><div class="rv-cell rv-b0" role="gridcell" data-t="RL, imitation &amp; control" data-m="Dec" data-lv="occasional" tabindex="0" aria-label="RL, imitation &amp; control, Dec: occasional"></div>
+    <div class="rv-rowlabel" title="Variational &amp; latent-variable">Variational &amp; latent-variable</div><div class="rv-cell rv-zero" role="gridcell" data-t="Variational &amp; latent-variable" data-m="Jan" data-lv="nothing" tabindex="0" aria-label="Variational &amp; latent-variable, Jan: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Variational &amp; latent-variable" data-m="Feb" data-lv="nothing" tabindex="0" aria-label="Variational &amp; latent-variable, Feb: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Variational &amp; latent-variable" data-m="Mar" data-lv="occasional" tabindex="0" aria-label="Variational &amp; latent-variable, Mar: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Variational &amp; latent-variable" data-m="Apr" data-lv="nothing" tabindex="0" aria-label="Variational &amp; latent-variable, Apr: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Variational &amp; latent-variable" data-m="May" data-lv="nothing" tabindex="0" aria-label="Variational &amp; latent-variable, May: nothing"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Variational &amp; latent-variable" data-m="Jun" data-lv="steady" tabindex="0" aria-label="Variational &amp; latent-variable, Jun: steady"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Variational &amp; latent-variable" data-m="Jul" data-lv="steady" tabindex="0" aria-label="Variational &amp; latent-variable, Jul: steady"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Variational &amp; latent-variable" data-m="Aug" data-lv="steady" tabindex="0" aria-label="Variational &amp; latent-variable, Aug: steady"></div><div class="rv-cell rv-b1" role="gridcell" data-t="Variational &amp; latent-variable" data-m="Sep" data-lv="light" tabindex="0" aria-label="Variational &amp; latent-variable, Sep: light"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Variational &amp; latent-variable" data-m="Oct" data-lv="occasional" tabindex="0" aria-label="Variational &amp; latent-variable, Oct: occasional"></div><div class="rv-cell rv-b3" role="gridcell" data-t="Variational &amp; latent-variable" data-m="Nov" data-lv="heavy" tabindex="0" aria-label="Variational &amp; latent-variable, Nov: heavy"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Variational &amp; latent-variable" data-m="Dec" data-lv="occasional" tabindex="0" aria-label="Variational &amp; latent-variable, Dec: occasional"></div>
+    <div class="rv-rowlabel" title="Molecular &amp; single-cell">Molecular &amp; single-cell</div><div class="rv-cell rv-b0" role="gridcell" data-t="Molecular &amp; single-cell" data-m="Jan" data-lv="occasional" tabindex="0" aria-label="Molecular &amp; single-cell, Jan: occasional"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Molecular &amp; single-cell" data-m="Feb" data-lv="occasional" tabindex="0" aria-label="Molecular &amp; single-cell, Feb: occasional"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Molecular &amp; single-cell" data-m="Mar" data-lv="occasional" tabindex="0" aria-label="Molecular &amp; single-cell, Mar: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Molecular &amp; single-cell" data-m="Apr" data-lv="nothing" tabindex="0" aria-label="Molecular &amp; single-cell, Apr: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Molecular &amp; single-cell" data-m="May" data-lv="nothing" tabindex="0" aria-label="Molecular &amp; single-cell, May: nothing"></div><div class="rv-cell rv-b1" role="gridcell" data-t="Molecular &amp; single-cell" data-m="Jun" data-lv="light" tabindex="0" aria-label="Molecular &amp; single-cell, Jun: light"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Molecular &amp; single-cell" data-m="Jul" data-lv="occasional" tabindex="0" aria-label="Molecular &amp; single-cell, Jul: occasional"></div><div class="rv-cell rv-b1" role="gridcell" data-t="Molecular &amp; single-cell" data-m="Aug" data-lv="light" tabindex="0" aria-label="Molecular &amp; single-cell, Aug: light"></div><div class="rv-cell rv-b1" role="gridcell" data-t="Molecular &amp; single-cell" data-m="Sep" data-lv="light" tabindex="0" aria-label="Molecular &amp; single-cell, Sep: light"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Molecular &amp; single-cell" data-m="Oct" data-lv="occasional" tabindex="0" aria-label="Molecular &amp; single-cell, Oct: occasional"></div><div class="rv-cell rv-b3" role="gridcell" data-t="Molecular &amp; single-cell" data-m="Nov" data-lv="heavy" tabindex="0" aria-label="Molecular &amp; single-cell, Nov: heavy"></div><div class="rv-cell rv-b1" role="gridcell" data-t="Molecular &amp; single-cell" data-m="Dec" data-lv="light" tabindex="0" aria-label="Molecular &amp; single-cell, Dec: light"></div>
+    <div class="rv-rowlabel" title="GFlowNets">GFlowNets</div><div class="rv-cell rv-zero" role="gridcell" data-t="GFlowNets" data-m="Jan" data-lv="nothing" tabindex="0" aria-label="GFlowNets, Jan: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="GFlowNets" data-m="Feb" data-lv="occasional" tabindex="0" aria-label="GFlowNets, Feb: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="GFlowNets" data-m="Mar" data-lv="nothing" tabindex="0" aria-label="GFlowNets, Mar: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="GFlowNets" data-m="Apr" data-lv="nothing" tabindex="0" aria-label="GFlowNets, Apr: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="GFlowNets" data-m="May" data-lv="nothing" tabindex="0" aria-label="GFlowNets, May: nothing"></div><div class="rv-cell rv-b2" role="gridcell" data-t="GFlowNets" data-m="Jun" data-lv="steady" tabindex="0" aria-label="GFlowNets, Jun: steady"></div><div class="rv-cell rv-b3" role="gridcell" data-t="GFlowNets" data-m="Jul" data-lv="heavy" tabindex="0" aria-label="GFlowNets, Jul: heavy"></div><div class="rv-cell rv-b0" role="gridcell" data-t="GFlowNets" data-m="Aug" data-lv="occasional" tabindex="0" aria-label="GFlowNets, Aug: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="GFlowNets" data-m="Sep" data-lv="nothing" tabindex="0" aria-label="GFlowNets, Sep: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="GFlowNets" data-m="Oct" data-lv="nothing" tabindex="0" aria-label="GFlowNets, Oct: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="GFlowNets" data-m="Nov" data-lv="occasional" tabindex="0" aria-label="GFlowNets, Nov: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="GFlowNets" data-m="Dec" data-lv="nothing" tabindex="0" aria-label="GFlowNets, Dec: nothing"></div>
+    <div class="rv-rowlabel" title="Energy-based models">Energy-based models</div><div class="rv-cell rv-zero" role="gridcell" data-t="Energy-based models" data-m="Jan" data-lv="nothing" tabindex="0" aria-label="Energy-based models, Jan: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Energy-based models" data-m="Feb" data-lv="nothing" tabindex="0" aria-label="Energy-based models, Feb: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Energy-based models" data-m="Mar" data-lv="nothing" tabindex="0" aria-label="Energy-based models, Mar: nothing"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Energy-based models" data-m="Apr" data-lv="steady" tabindex="0" aria-label="Energy-based models, Apr: steady"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Energy-based models" data-m="May" data-lv="nothing" tabindex="0" aria-label="Energy-based models, May: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Energy-based models" data-m="Jun" data-lv="nothing" tabindex="0" aria-label="Energy-based models, Jun: nothing"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Energy-based models" data-m="Jul" data-lv="steady" tabindex="0" aria-label="Energy-based models, Jul: steady"></div><div class="rv-cell rv-b1" role="gridcell" data-t="Energy-based models" data-m="Aug" data-lv="light" tabindex="0" aria-label="Energy-based models, Aug: light"></div><div class="rv-cell rv-b1" role="gridcell" data-t="Energy-based models" data-m="Sep" data-lv="light" tabindex="0" aria-label="Energy-based models, Sep: light"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Energy-based models" data-m="Oct" data-lv="nothing" tabindex="0" aria-label="Energy-based models, Oct: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Energy-based models" data-m="Nov" data-lv="occasional" tabindex="0" aria-label="Energy-based models, Nov: occasional"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Energy-based models" data-m="Dec" data-lv="occasional" tabindex="0" aria-label="Energy-based models, Dec: occasional"></div>
+    <div class="rv-rowlabel" title="Alignment &amp; AI safety">Alignment &amp; AI safety</div><div class="rv-cell rv-zero" role="gridcell" data-t="Alignment &amp; AI safety" data-m="Jan" data-lv="nothing" tabindex="0" aria-label="Alignment &amp; AI safety, Jan: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Alignment &amp; AI safety" data-m="Feb" data-lv="nothing" tabindex="0" aria-label="Alignment &amp; AI safety, Feb: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Alignment &amp; AI safety" data-m="Mar" data-lv="nothing" tabindex="0" aria-label="Alignment &amp; AI safety, Mar: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Alignment &amp; AI safety" data-m="Apr" data-lv="occasional" tabindex="0" aria-label="Alignment &amp; AI safety, Apr: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Alignment &amp; AI safety" data-m="May" data-lv="nothing" tabindex="0" aria-label="Alignment &amp; AI safety, May: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Alignment &amp; AI safety" data-m="Jun" data-lv="nothing" tabindex="0" aria-label="Alignment &amp; AI safety, Jun: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Alignment &amp; AI safety" data-m="Jul" data-lv="occasional" tabindex="0" aria-label="Alignment &amp; AI safety, Jul: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Alignment &amp; AI safety" data-m="Aug" data-lv="nothing" tabindex="0" aria-label="Alignment &amp; AI safety, Aug: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Alignment &amp; AI safety" data-m="Sep" data-lv="occasional" tabindex="0" aria-label="Alignment &amp; AI safety, Sep: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Alignment &amp; AI safety" data-m="Oct" data-lv="nothing" tabindex="0" aria-label="Alignment &amp; AI safety, Oct: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Alignment &amp; AI safety" data-m="Nov" data-lv="occasional" tabindex="0" aria-label="Alignment &amp; AI safety, Nov: occasional"></div><div class="rv-cell rv-b3" role="gridcell" data-t="Alignment &amp; AI safety" data-m="Dec" data-lv="heavy" tabindex="0" aria-label="Alignment &amp; AI safety, Dec: heavy"></div>
+    <div class="rv-rowlabel" title="Adversarial &amp; divergence objectives">Adversarial &amp; divergence objectives</div><div class="rv-cell rv-zero" role="gridcell" data-t="Adversarial &amp; divergence objectives" data-m="Jan" data-lv="nothing" tabindex="0" aria-label="Adversarial &amp; divergence objectives, Jan: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Adversarial &amp; divergence objectives" data-m="Feb" data-lv="nothing" tabindex="0" aria-label="Adversarial &amp; divergence objectives, Feb: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Adversarial &amp; divergence objectives" data-m="Mar" data-lv="nothing" tabindex="0" aria-label="Adversarial &amp; divergence objectives, Mar: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Adversarial &amp; divergence objectives" data-m="Apr" data-lv="nothing" tabindex="0" aria-label="Adversarial &amp; divergence objectives, Apr: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Adversarial &amp; divergence objectives" data-m="May" data-lv="nothing" tabindex="0" aria-label="Adversarial &amp; divergence objectives, May: nothing"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Adversarial &amp; divergence objectives" data-m="Jun" data-lv="steady" tabindex="0" aria-label="Adversarial &amp; divergence objectives, Jun: steady"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Adversarial &amp; divergence objectives" data-m="Jul" data-lv="nothing" tabindex="0" aria-label="Adversarial &amp; divergence objectives, Jul: nothing"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Adversarial &amp; divergence objectives" data-m="Aug" data-lv="steady" tabindex="0" aria-label="Adversarial &amp; divergence objectives, Aug: steady"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Adversarial &amp; divergence objectives" data-m="Sep" data-lv="occasional" tabindex="0" aria-label="Adversarial &amp; divergence objectives, Sep: occasional"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Adversarial &amp; divergence objectives" data-m="Oct" data-lv="occasional" tabindex="0" aria-label="Adversarial &amp; divergence objectives, Oct: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Adversarial &amp; divergence objectives" data-m="Nov" data-lv="nothing" tabindex="0" aria-label="Adversarial &amp; divergence objectives, Nov: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Adversarial &amp; divergence objectives" data-m="Dec" data-lv="nothing" tabindex="0" aria-label="Adversarial &amp; divergence objectives, Dec: nothing"></div>
+    <div class="rv-rowlabel" title="Interpretability &amp; probing">Interpretability &amp; probing</div><div class="rv-cell rv-zero" role="gridcell" data-t="Interpretability &amp; probing" data-m="Jan" data-lv="nothing" tabindex="0" aria-label="Interpretability &amp; probing, Jan: nothing"></div><div class="rv-cell rv-b2" role="gridcell" data-t="Interpretability &amp; probing" data-m="Feb" data-lv="steady" tabindex="0" aria-label="Interpretability &amp; probing, Feb: steady"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Interpretability &amp; probing" data-m="Mar" data-lv="nothing" tabindex="0" aria-label="Interpretability &amp; probing, Mar: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Interpretability &amp; probing" data-m="Apr" data-lv="occasional" tabindex="0" aria-label="Interpretability &amp; probing, Apr: occasional"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Interpretability &amp; probing" data-m="May" data-lv="occasional" tabindex="0" aria-label="Interpretability &amp; probing, May: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Interpretability &amp; probing" data-m="Jun" data-lv="nothing" tabindex="0" aria-label="Interpretability &amp; probing, Jun: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Interpretability &amp; probing" data-m="Jul" data-lv="nothing" tabindex="0" aria-label="Interpretability &amp; probing, Jul: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Interpretability &amp; probing" data-m="Aug" data-lv="nothing" tabindex="0" aria-label="Interpretability &amp; probing, Aug: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Interpretability &amp; probing" data-m="Sep" data-lv="nothing" tabindex="0" aria-label="Interpretability &amp; probing, Sep: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Interpretability &amp; probing" data-m="Oct" data-lv="nothing" tabindex="0" aria-label="Interpretability &amp; probing, Oct: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Interpretability &amp; probing" data-m="Nov" data-lv="nothing" tabindex="0" aria-label="Interpretability &amp; probing, Nov: nothing"></div><div class="rv-cell rv-b1" role="gridcell" data-t="Interpretability &amp; probing" data-m="Dec" data-lv="light" tabindex="0" aria-label="Interpretability &amp; probing, Dec: light"></div>
+    <div class="rv-rowlabel" title="Graphs &amp; structure">Graphs &amp; structure</div><div class="rv-cell rv-b0" role="gridcell" data-t="Graphs &amp; structure" data-m="Jan" data-lv="occasional" tabindex="0" aria-label="Graphs &amp; structure, Jan: occasional"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Graphs &amp; structure" data-m="Feb" data-lv="occasional" tabindex="0" aria-label="Graphs &amp; structure, Feb: occasional"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Graphs &amp; structure" data-m="Mar" data-lv="occasional" tabindex="0" aria-label="Graphs &amp; structure, Mar: occasional"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Graphs &amp; structure" data-m="Apr" data-lv="occasional" tabindex="0" aria-label="Graphs &amp; structure, Apr: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Graphs &amp; structure" data-m="May" data-lv="nothing" tabindex="0" aria-label="Graphs &amp; structure, May: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Graphs &amp; structure" data-m="Jun" data-lv="nothing" tabindex="0" aria-label="Graphs &amp; structure, Jun: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Graphs &amp; structure" data-m="Jul" data-lv="nothing" tabindex="0" aria-label="Graphs &amp; structure, Jul: nothing"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Graphs &amp; structure" data-m="Aug" data-lv="nothing" tabindex="0" aria-label="Graphs &amp; structure, Aug: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Graphs &amp; structure" data-m="Sep" data-lv="occasional" tabindex="0" aria-label="Graphs &amp; structure, Sep: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Graphs &amp; structure" data-m="Oct" data-lv="nothing" tabindex="0" aria-label="Graphs &amp; structure, Oct: nothing"></div><div class="rv-cell rv-b0" role="gridcell" data-t="Graphs &amp; structure" data-m="Nov" data-lv="occasional" tabindex="0" aria-label="Graphs &amp; structure, Nov: occasional"></div><div class="rv-cell rv-zero" role="gridcell" data-t="Graphs &amp; structure" data-m="Dec" data-lv="nothing" tabindex="0" aria-label="Graphs &amp; structure, Dec: nothing"></div>
+  </div>
+</div>
+<div class="rv-legend"><span>less</span><i class="rv-sw rv-zero"></i><i class="rv-sw rv-b0"></i><i class="rv-sw rv-b1"></i><i class="rv-sw rv-b2"></i><i class="rv-sw rv-b3"></i><i class="rv-sw rv-b4"></i><span>more</span></div>
+
+<p class="rv-h" style="margin-top:1.7rem">The words that defined each month</p>
+<p class="rv-sub">Left to right is January to December. A term sits over the month it belonged to, but words spill into their neighbours &mdash; interests rarely stop at a month boundary. Bigger means more distinctive to that month; each month's leading term is picked out in colour.</p>
+<div class="rv-wide"><svg class="rv-cloud" viewBox="0 0 1180 344" role="img" aria-label="Word cloud of the year. Horizontal position marks the month a term belonged to, from January on the left to December on the right; larger words were more distinctive to their month." xmlns="http://www.w3.org/2000/svg"><line class="rv-rule" x1="105.0" y1="0" x2="105.0" y2="320.0"/><line class="rv-rule" x1="202.0" y1="0" x2="202.0" y2="320.0"/><line class="rv-rule" x1="299.0" y1="0" x2="299.0" y2="320.0"/><line class="rv-rule" x1="396.0" y1="0" x2="396.0" y2="320.0"/><line class="rv-rule" x1="493.0" y1="0" x2="493.0" y2="320.0"/><line class="rv-rule" x1="590.0" y1="0" x2="590.0" y2="320.0"/><line class="rv-rule" x1="687.0" y1="0" x2="687.0" y2="320.0"/><line class="rv-rule" x1="784.0" y1="0" x2="784.0" y2="320.0"/><line class="rv-rule" x1="881.0" y1="0" x2="881.0" y2="320.0"/><line class="rv-rule" x1="978.0" y1="0" x2="978.0" y2="320.0"/><line class="rv-rule" x1="1075.0" y1="0" x2="1075.0" y2="320.0"/><text class="rv-ax" x="56.5" y="336.0">Jan</text><text class="rv-ax" x="153.5" y="336.0">Feb</text><text class="rv-ax" x="250.5" y="336.0">Mar</text><text class="rv-ax" x="347.5" y="336.0">Apr</text><text class="rv-ax" x="444.5" y="336.0">May</text><text class="rv-ax" x="541.5" y="336.0">Jun</text><text class="rv-ax" x="638.5" y="336.0">Jul</text><text class="rv-ax" x="735.5" y="336.0">Aug</text><text class="rv-ax" x="832.5" y="336.0">Sep</text><text class="rv-ax" x="929.5" y="336.0">Oct</text><text class="rv-ax" x="1026.5" y="336.0">Nov</text><text class="rv-ax" x="1123.5" y="336.0">Dec</text><text class="rv-year" x="0" y="336.0">2026</text><text class="rv-w" x="63.9" y="80.7" font-size="10.5">beam search<title>January</title></text><text class="rv-w" x="163.2" y="225.4" font-size="10.5">causal mediation<title>February</title></text><text class="rv-w" x="184.0" y="244.7" font-size="10.5">tokenizer<title>March</title></text><text class="rv-w" x="360.8" y="312.9" font-size="10.5">overparameterization<title>April</title></text><text class="rv-w" x="485.5" y="218.4" font-size="10.5">probes<title>May</title></text><text class="rv-w" x="545.5" y="95.8" font-size="10.5">GAIL<title>June</title></text><text class="rv-w" x="620.5" y="256.0" font-size="10.5">red-teaming<title>July</title></text><text class="rv-w" x="788.1" y="149.3" font-size="10.5">latent EBM<title>August</title></text><text class="rv-w" x="852.5" y="67.2" font-size="10.5">SEGO<title>September</title></text><text class="rv-w" x="918.6" y="119.9" font-size="10.5">Thompson<title>October</title></text><text class="rv-w" x="1068.5" y="275.1" font-size="10.5">diffusion language<title>November</title></text><text class="rv-w" x="1154.8" y="255.8" font-size="10.5">scVI<title>December</title></text><text class="rv-w" x="83.9" y="302.7" font-size="12.5">image generation<title>January</title></text><text class="rv-w" x="224.7" y="308.7" font-size="12.5">BERT NLP pipeline<title>February</title></text><text class="rv-w" x="317.7" y="273.0" font-size="12.5">SmolLM2<title>March</title></text><text class="rv-w" x="447.4" y="180.6" font-size="12.5">neural networks<title>April</title></text><text class="rv-w" x="454.3" y="295.6" font-size="12.5">image classification<title>May</title></text><text class="rv-w" x="553.0" y="236.5" font-size="12.5">high-reward states<title>June</title></text><text class="rv-w" x="707.7" y="236.9" font-size="12.5">sequential Monte Carlo<title>July</title></text><text class="rv-w" x="744.2" y="314.0" font-size="12.5">exploration marginal matching<title>August</title></text><text class="rv-w" x="883.9" y="204.9" font-size="12.5">molecular optimization<title>September</title></text><text class="rv-w" x="914.1" y="28.6" font-size="12.5">image inpainting colorization<title>October</title></text><text class="rv-w" x="1067.3" y="256.8" font-size="12.5">discrete diffusion<title>November</title></text><text class="rv-w" x="1123.5" y="156.3" font-size="12.5">SPIN<title>December</title></text><text class="rv-w" x="63.7" y="262.0" font-size="14.7">unlikelihood<title>January</title></text><text class="rv-w" x="169.0" y="283.2" font-size="14.7">biological sequence design<title>February</title></text><text class="rv-w" x="300.5" y="77.9" font-size="14.7">gradient estimator<title>March</title></text><text class="rv-w" x="357.7" y="19.7" font-size="14.7">energy transformer<title>April</title></text><text class="rv-w" x="474.0" y="201.3" font-size="14.7">instabilities<title>May</title></text><text class="rv-w" x="539.9" y="18.7" font-size="14.7">high-probability regions<title>June</title></text><text class="rv-w" x="649.6" y="291.3" font-size="14.7">generative flow networks<title>July</title></text><text class="rv-w" x="760.2" y="208.0" font-size="14.7">SMM<title>August</title></text><text class="rv-w" x="816.9" y="49.7" font-size="14.7">GraphOpt<title>September</title></text><text class="rv-w" x="961.1" y="233.0" font-size="14.7">score-based generative<title>October</title></text><text class="rv-w" x="1026.7" y="149.4" font-size="14.7">text generation<title>November</title></text><text class="rv-w" x="1107.2" y="32.5" font-size="14.7">demonstration<title>December</title></text><text class="rv-w" x="56.5" y="240.5" font-size="17.0">VAR<title>January</title></text><text class="rv-w" x="118.4" y="207.3" font-size="17.0">polysemanticity<title>February</title></text><text class="rv-w" x="296.6" y="56.3" font-size="17.0">graph diffusion<title>March</title></text><text class="rv-w" x="368.2" y="203.7" font-size="17.0">subliminal<title>April</title></text><text class="rv-w" x="502.5" y="119.4" font-size="17.0">regularization<title>May</title></text><text class="rv-w" x="541.5" y="260.7" font-size="17.0">ACE<title>June</title></text><text class="rv-w" x="594.3" y="183.9" font-size="17.0">synthesizable<title>July</title></text><text class="rv-w" x="730.9" y="72.7" font-size="17.0">high-entropy tokens<title>August</title></text><text class="rv-w" x="832.5" y="228.0" font-size="17.0">DxMI<title>September</title></text><text class="rv-w" x="929.5" y="142.5" font-size="17.0">SDE<title>October</title></text><text class="rv-w" x="1026.5" y="56.9" font-size="17.0">flow matching<title>November</title></text><text class="rv-w" x="1123.1" y="183.9" font-size="17.0">self-play<title>December</title></text><text class="rv-w" x="119.4" y="140.4" font-size="19.8">visual autoregressive<title>January</title></text><text class="rv-w" x="153.5" y="62.6" font-size="19.8">gender bias<title>February</title></text><text class="rv-w" x="254.8" y="206.2" font-size="19.8">graph DiT<title>March</title></text><text class="rv-w" x="327.9" y="141.1" font-size="19.8">EBTs<title>April</title></text><text class="rv-w" x="446.1" y="275.2" font-size="19.8">SGD<title>May</title></text><text class="rv-w" x="528.2" y="46.0" font-size="19.8">balance GFlowNets<title>June</title></text><text class="rv-w" x="640.6" y="157.0" font-size="19.8">boosted GFlowNets<title>July</title></text><text class="rv-w" x="729.4" y="184.3" font-size="19.8">adversarial<title>August</title></text><text class="rv-w" x="826.4" y="98.8" font-size="19.8">adversarial EBMs<title>September</title></text><text class="rv-w" x="931.1" y="295.4" font-size="19.8">flow matching<title>October</title></text><text class="rv-w" x="1028.1" y="209.8" font-size="19.8">single-cell<title>November</title></text><text class="rv-w" x="1083.6" y="127.6" font-size="19.8">superintelligence<title>December</title></text><text class="rv-w rv-wE" x="138.0" y="29.7" font-size="24.0">next-scale prediction<title>January</title></text><text class="rv-w rv-wE" x="182.0" y="178.7" font-size="24.0">mechanistic interpretability<title>February</title></text><text class="rv-w rv-wE" x="250.5" y="109.3" font-size="24.0">non-canonical tokenizations<title>March</title></text><text class="rv-w rv-wE" x="347.5" y="247.7" font-size="24.0">associative memory<title>April</title></text><text class="rv-w rv-wE" x="448.5" y="158.9" font-size="24.0">weight decay<title>May</title></text><text class="rv-w rv-wE" x="541.5" y="76.6" font-size="24.0">f-divergence<title>June</title></text><text class="rv-w rv-wE" x="638.5" y="215.0" font-size="24.0">exposure bias<title>July</title></text><text class="rv-w rv-wE" x="735.5" y="129.5" font-size="24.0">divergence triangle<title>August</title></text><text class="rv-w rv-wE" x="832.5" y="267.9" font-size="24.0">maximum entropy inverse<title>September</title></text><text class="rv-w rv-wE" x="929.5" y="182.4" font-size="24.0">one-step<title>October</title></text><text class="rv-w rv-wE" x="1026.5" y="96.8" font-size="24.0">latent diffusion<title>November</title></text><text class="rv-w rv-wE" x="1123.5" y="235.2" font-size="24.0">SFT<title>December</title></text></svg></div>
+
+<p class="rv-note">Built from my reading list for the year. Titles and abstracts were fetched from arXiv,
+Nature and the original sites; themes are assigned by keyword rules over title + abstract, so a paper
+can appear in several rows. Rows are ordered by how much of the year they took up.</p>
+
+<div class="rv-tip" id="rv-tip"></div>
+</div>
+<script>
+(function(){
+  var root=document.currentScript.previousElementSibling;
+  if(!root)return;
+  var tip=root.querySelector("#rv-tip");
+  function show(el){
+    tip.textContent=el.dataset.m+" - "+el.dataset.t+" - "+el.dataset.lv;
+    var r=el.getBoundingClientRect();
+    tip.style.opacity="1";
+    tip.style.left=Math.min(window.innerWidth-tip.offsetWidth-8,Math.max(8,r.left+r.width/2-tip.offsetWidth/2))+"px";
+    tip.style.top=(r.top-tip.offsetHeight-7)+"px";
+  }
+  function hide(){ tip.style.opacity="0"; }
+  root.querySelectorAll(".rv-cell").forEach(function(el){
+    el.addEventListener("mouseenter",function(){ show(el); });
+    el.addEventListener("focus",function(){ show(el); });
+    el.addEventListener("mouseleave",hide);
+    el.addEventListener("blur",hide);
+  });
+  window.addEventListener("scroll",hide,{ passive:true });
+})();
+</script>
+
+
+
+  </div>
+
+  <footer class="post-footer">
+    <ul class="post-tags">
+      <li><a href="https://hohyun312.github.io/tags/reading/">Reading</a></li>
+      <li><a href="https://hohyun312.github.io/tags/machine-learning/">Machine Learning</a></li>
+    </ul>
+  </footer>
+</article>
+    </main>
+    
+<footer class="footer">
+        <span>&copy; 2026 <a href="https://hohyun312.github.io/">Hohyun Kim</a></span> · 
+
+    
+    
+    <span>
+        Powered by
+        <a href="https://gohugo.io/?utm_source=papermod" rel="noopener" target="_blank">Hugo</a> &
+        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
+    </span>
+</footer>
+<a href="#top" id="top-link" class="top-link hidden" aria-label="go to top" title="Go to Top (Alt + G)" accesskey="g">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevrons-up">
+        <polyline points="17 11 12 6 7 11"></polyline>
+        <polyline points="17 18 12 13 7 18"></polyline>
+    </svg>
+</a>
+
+<script>
+    let menu = document.getElementById('menu');
+    if (menu) {
+        
+        const scrollPosition = localStorage.getItem("menu-scroll-position");
+        if (scrollPosition) {
+            menu.scrollLeft = parseInt(scrollPosition, 10);
+        }
+        
+        menu.onscroll = function () {
+            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
+        }
+    }
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            var id = this.getAttribute("href").substr(1);
+            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
+                    behavior: "smooth"
+                });
+            } else {
+                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
+            }
+            if (id === "top") {
+                history.replaceState(null, null, " ");
+            } else {
+                history.pushState(null, null, `#${id}`);
+            }
+        });
+    });
+
+</script>
+<script>
+    var toplink = document.getElementById("top-link");
+    window.onscroll = function () {
+        const scrollThreshold = window.innerHeight;
+        if (document.body.scrollTop > scrollThreshold || document.documentElement.scrollTop > scrollThreshold) {
+            toplink.classList.remove("hidden");
+        } else {
+            toplink.classList.add("hidden");
+        }
+    };
+
+</script>
+<script>
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+        const html = document.querySelector("html");
+        if (html.dataset.theme === "dark") {
+            html.dataset.theme = 'light';
+            localStorage.setItem("pref-theme", 'light');
+        } else {
+            html.dataset.theme = 'dark';
+            localStorage.setItem("pref-theme", 'dark');
+        }
+    })
+
+</script>
+</body>
+
+</html>
